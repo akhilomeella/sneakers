@@ -13,7 +13,7 @@ const Collections = () => {
       try {
         // Fetch all sneakers using the query param we built earlier
         const response = await fetch(
-          "http://localhost:3000/api/v1/products/sneakers?category="
+          "https://sneakers-loke.onrender.com/api/v1/products/sneakers?category=",
         );
         const data = await response.json();
 
@@ -59,6 +59,7 @@ const Collections = () => {
             images={item.images}
             price={item.price}
             description={item.description}
+            sizes={item.sizes}
           />
         ))}
       </div>
